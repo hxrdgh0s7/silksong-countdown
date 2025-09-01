@@ -1,0 +1,49 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #f8f8f8;
+  color: #000000;
+}
+
+/* Vídeo de fundo */
+#background-video {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%) scale(1.2);
+  object-fit: cover;
+  z-index: -1;
+  filter: blur(8px) brightness(1) contrast(1) saturate(1.4);
+  opacity: 0.9; /* agora não é mais transparente */
+}
+
+/* Ajuste do container para garantir legibilidade */
+.container {
+  position: relative;
+  background: rgba(0, 0, 0, 0.568); /* fundo preto mais escuro e semi-transparente */
+  padding: 2rem 3rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  text-align: center;
+  color: #fff; /* texto branco */
+  max-width: 500px; /* opcional: limita a largura do retângulo */
+  margin: 0 auto;   /* centraliza horizontalmente */
+}
+
+#countdown {
+  font-size: 2rem;
+  margin-top: 1.5rem;
+}
+
+#countdown span {
+  display: inline-block;
+  min-width: 60px;
+}
